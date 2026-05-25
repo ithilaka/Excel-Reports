@@ -8,7 +8,7 @@ This repository contains a collection of Excel reporting and dashboard projects.
 
 This project analyzes historical sales data from a global retail/e-commerce business. The report focuses on sales performance, profitability, discount patterns, shipping efficiency, customer segments, product categories, and regional performance.
 
-[View Project](./Global-Superstore)
+[View Project](./Global%20Superstore)
 
 ## Skills Demonstrated
 
